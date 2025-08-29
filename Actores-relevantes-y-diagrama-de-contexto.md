@@ -8,3 +8,5 @@
 * Servicio al cliente: Personal encargado de supervisar y garantizar la continuidad de las operaciones.
 * Organismo de marketing: Encargado de diseñar y ejecutar campañas de captación y fidelización de clientes.
  
+El diagrama de contexto queda:
+<img width="1043" height="700" alt="image" src="https://github.com/user-attachments/assets/c2b9348f-e160-4049-8723-af72df6e12d4" />
