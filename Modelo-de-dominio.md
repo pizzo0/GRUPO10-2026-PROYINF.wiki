@@ -18,4 +18,6 @@ El objetivo del modelo es describir el dominio del préstamo de consumo digital 
 * AvisoCobranza: Mensajes de comunicación por parte de la entidad bancaria al cliente ligadas al préstamo.
 
 ## Modelo de dominio
-<img width="890" height="1406" alt="image" src="https://github.com/user-attachments/assets/4544a9c9-7b26-44ce-bb27-7531135f7155" />
+<img width="800" height="1309" alt="image" src="https://github.com/user-attachments/assets/c07dcd5f-d016-4c8a-8125-ea25524459d6" />
+
+
