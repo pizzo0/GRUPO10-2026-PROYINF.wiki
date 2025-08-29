@@ -18,6 +18,8 @@ El objetivo del modelo es describir el dominio del préstamo de consumo digital 
 * AvisoCobranza: Mensajes de comunicación por parte de la entidad bancaria al cliente ligadas al préstamo.
 
 ## Modelo de dominio
+El proceso comienza con la simulación, de la que surgen ofertas; el cliente selecciona una oferta y crea la solicitud. La solicitud acredita identidad y pasa por validaciones y evaluación de riesgo. Si se aprueba, se emite el contrato que, al firmarse válidamente, origina el préstamo; a partir de allí puede ocurrir el desembolso, se genera el plan de pagos (cuotas) y se registran pagos, emitiendo avisos de cobranza cuando corresponde.
+
 <img width="800" height="1309" alt="image" src="https://github.com/user-attachments/assets/c07dcd5f-d016-4c8a-8125-ea25524459d6" />
 
 
