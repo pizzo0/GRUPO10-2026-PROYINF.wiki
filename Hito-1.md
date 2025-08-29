@@ -1,0 +1,1 @@
+En esta wiki se encontraran los primeros puntos referentes al hito 1 respecto a la digitalización del sistema de prestamos en un banco.
