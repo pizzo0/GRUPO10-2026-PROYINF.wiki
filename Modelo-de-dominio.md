@@ -1,2 +1,21 @@
-<img width="988" height="1009" alt="VLH1Rnmj3BtFhq1x_AH4NwvpIhH9rHwgHadLQ-K5xyOLu16OLRfL_tipX2dCQkbfWB4Vp_Pxt4Q18CdPuOKCAeVomYOEmw0jnAYsbj0Bgb-3KbUAJFw49FdhsUq2vYKw89jNWXRtx7dulM0yioLDaimQPO_w1V9AWuVtPCTUkCI3uNmsMJZnPumOt_4XmXFkCQ3NLD8mpj7rndlMoQ4N_c" src="https://github.com/user-attachments/assets/7ac337bb-48a3-4d40-991f-3df122219ff5" />
-r
+# Objetivo
+El objetivo del modelo es describir el dominio del préstamo de consumo digital y representar su flujo de negocio de inicio a fin a través de entidades y relaciones, de modo que queden explícitas las reglas (por ejemplo; la firma válida origina el préstamo) y la trazabilidad entre simulación, oferta, solicitud, contrato, desembolso, plan de pagos y cobranza, asegurando así consistencia entre lo ofertado, lo solicitado y lo contratado.
+
+
+
+## Entidades principales
+* Cliente: Titular de préstamo.
+* Simulación + Oferta: El cliente explora alternativas. 
+* Solicitud: Inicio formal del proceso.
+* DocumentacionIdentidad + OCR: Se acredita la identidad del cliente con extracción automática de datos.
+* Validación: Resultado de solicitud e identidad.
+* Evaluación: Resultado de modelo scoring (nivel de riesgo y motivos).
+* Contrato -> Firma: Si la solicitud se aprueba, se emite un contrato y se firma.
+* Préstamo: Entidad principal
+* Desembolso: Abono a la cuenta destino.
+* Cuota: Plan de pago del préstamo.
+* Pago: Abonos por parte del cliente a la entidad bancaria.
+* AvisoCobranza: Mensajes de comunicación por parte de la entidad bancaria al cliente ligadas al préstamo.
+
+## Modelo de dominio
+<img width="890" height="1406" alt="image" src="https://github.com/user-attachments/assets/4544a9c9-7b26-44ce-bb27-7531135f7155" />
