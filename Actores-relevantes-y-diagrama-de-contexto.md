@@ -13,4 +13,4 @@ Tenemos los siguientes actores que interactan con el sistema:
 
 El diagrama queda de la siguiente forma:
 
-<img width="1280" height="919" alt="e7bd43fa-de8d-418b-a3fc-777cbc18b5ea" src="https://github.com/user-attachments/assets/b9e1c616-c9b5-423d-8e15-cc240fac7c97" />
+<img width="1280" height="auto" alt="e7bd43fa-de8d-418b-a3fc-777cbc18b5ea" src="https://github.com/user-attachments/assets/b9e1c616-c9b5-423d-8e15-cc240fac7c97" />
