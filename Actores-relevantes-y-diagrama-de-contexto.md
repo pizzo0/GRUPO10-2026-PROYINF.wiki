@@ -15,4 +15,4 @@ Tenemos los siguientes actores que interactan con el sistema:
 
 El `diagrama de contexto` queda de la siguiente forma:
 
-<img width="1280" height="auto" alt="e7bd43fa-de8d-418b-a3fc-777cbc18b5ea" src="https://github.com/user-attachments/assets/b9e1c616-c9b5-423d-8e15-cc240fac7c97" />
+<img width="1280" height="auto" alt="cb5db7ba-20bd-49fa-b176-17225d340c76" src="https://github.com/user-attachments/assets/113f34d2-2a5a-4cda-8917-998065f1ed12" />
