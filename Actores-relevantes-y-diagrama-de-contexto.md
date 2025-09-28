@@ -1,4 +1,4 @@
-# Actores
+# Actores relevantes
 
 Tenemos los siguientes actores que interactan con el sistema:
 
@@ -10,6 +10,8 @@ Tenemos los siguientes actores que interactan con el sistema:
 * Organismo de marketing: Encargado de diseñar y ejecutar campañas de captación y fidelización de clientes.
 * Servicio al cliente: Personal encargado de supervisar y garantizar la continuidad de las operaciones.
 * Sistema análisis de riesgo: Sistema especializado en evaluar los riesgos asociados a la aprobación de créditos.
+
+# Diagrama de contexto
 
 El `diagrama de contexto` queda de la siguiente forma:
 
