@@ -9,8 +9,8 @@
 ![Imagen de WhatsApp 2025-09-27 a las 19 59 26_036b6eaa](https://github.com/user-attachments/assets/01008fc1-883d-4a32-af1e-3bcc61bd608d)
 
 # Historia de usuario 2
-###Prestamo Máximo disponible
-**Caso**: El cliente envía sus datos y documentos necesarios para que el orquestador (coordinador de los servicios) mande los datos al motor de elegibilidad. Para que se haga una evaluación.
+### Prestamo Máximo disponible
+**Caso**: El cliente envía sus datos y documentos necesarios para que el orquestador (coordinador de los servicios) mande los datos al motor de elegibilidad, para que se haga una evaluación del crédito.
 * ** Si es aprobado**, Se muestra al usuario el préstamo máximo disponible.
 * ** Si es rechazada**, se informa el motivo de rechazo al cliente
 ![Imagen de WhatsApp 2025-09-28 a las 17 58 18_e310a866](https://github.com/user-attachments/assets/91e857ef-51fe-4751-b57a-bae3cc9e53fe)
