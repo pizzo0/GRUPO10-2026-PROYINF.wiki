@@ -1,12 +1,16 @@
 # Actores
+
+Tenemos los siguientes actores que interactan con el sistema:
+
 * Cliente: Persona que realiza la solicitud de financiamiento.
 * Entidad financiera: Organización encargada de otorgar y administrar los créditos.
 * Plataforma de pagos: Sistema que gestiona la entrega y recepción del dinero asociado al crédito.
 * Gestor de cobranzas: Responsable de ejecutar los procesos de cobro de cuotas.
-* Módulo de validación: Componente encargado de verificar la información y antecedentes del solicitante.
-* Sistema de análisis de riesgo: Sistema especializado en evaluar los riesgos asociados a la aprobación de créditos.
-* Servicio al cliente: Personal encargado de supervisar y garantizar la continuidad de las operaciones.
+* Modulo de validación: Componente encargado de verificar la información y antecedentes del solicitante.
 * Organismo de marketing: Encargado de diseñar y ejecutar campañas de captación y fidelización de clientes.
- 
-El diagrama de contexto queda:
-<img width="1043" height="700" alt="image" src="https://github.com/user-attachments/assets/c2b9348f-e160-4049-8723-af72df6e12d4" />
+* Servicio al cliente: Personal encargado de supervisar y garantizar la continuidad de las operaciones.
+* Sistema análisis de riesgo: Sistema especializado en evaluar los riesgos asociados a la aprobación de créditos.
+
+El diagrama queda de la siguiente forma:
+
+<img width="1280" height="919" alt="e7bd43fa-de8d-418b-a3fc-777cbc18b5ea" src="https://github.com/user-attachments/assets/b9e1c616-c9b5-423d-8e15-cc240fac7c97" />
