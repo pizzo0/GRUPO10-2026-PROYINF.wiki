@@ -9,9 +9,9 @@ Tenemos los siguientes actores que interactan con el sistema:
 * Modulo de validación: Componente encargado de verificar la información y antecedentes del solicitante.
 * Organismo de marketing: Encargado de diseñar y ejecutar campañas de captación y fidelización de clientes.
 * Servicio al cliente: Personal encargado de supervisar y garantizar la continuidad de las operaciones.
-* Sistema análisis de riesgo: Sistema especializado en evaluar los riesgos asociados a la aprobación de créditos.
+* Sistema de análisis de riesgo: Sistema especializado en evaluar los riesgos asociados a la aprobación de créditos.
 
-# Diagrama de contexto
+## Diagrama de contexto
 
 El `diagrama de contexto` queda de la siguiente forma:
 
