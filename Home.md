@@ -1,4 +1,6 @@
-# Sistema de prestamos online
+# Proyecto Grupo 24
+
+Sistema de prestamos online
 
 ## Indice
 
