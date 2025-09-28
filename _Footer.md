@@ -1,0 +1,1 @@
+[Indice](https://github.com/not-nen/GRUPO24-2025-PROYINF/wiki#indice)
