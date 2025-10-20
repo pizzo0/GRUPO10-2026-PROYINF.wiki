@@ -25,3 +25,9 @@
 **Resultado**: Alternativa recomendada para continuar con la solicitud.
 
 ![Imagen de WhatsApp 2025-09-24 a las 20 00 44_6cc7b277](https://github.com/user-attachments/assets/fa5806ae-022b-4e7a-a0f2-555cf5685748)
+
+# Historia de usuario 4
+### Seguimiento del estado de préstamo
+**Caso**: El cliente ingresa a su cuenta y puede acceder al estado en el cual se encuentra su préstamo, tales como cantidad de cuotas, tiempo, etc.
+
+![Imagen de WhatsApp 2025-10-19 a las 20 26 51_840771ef](https://github.com/user-attachments/assets/c969b3b7-9c77-4f7b-b919-c4a431cbc968)
