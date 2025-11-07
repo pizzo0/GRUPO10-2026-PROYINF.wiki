@@ -7,3 +7,4 @@
       - [Diagrama de contexto](https://github.com/not-nen/GRUPO24-2025-PROYINF/wiki/Actores-relevantes-y-diagrama-de-contexto#diagrama-de-contexto)
   - [Modelo de dominio](Modelo-de-dominio)
   - [Diagramas de secuencia](Diagramas-de-secuencia)
+  - [Servicios](Servicios)
