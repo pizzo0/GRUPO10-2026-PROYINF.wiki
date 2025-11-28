@@ -11,3 +11,4 @@
 - [Modelo de dominio](Modelo-de-dominio)
 - [Diagramas de secuencia](Diagramas-de-secuencia)
 - [Servicios](Servicios)
+- [Resultados finales](Resultados-finales)
