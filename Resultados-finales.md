@@ -3,9 +3,9 @@
 El simulador presenta la capacidad de realizar una asignación personalizada de cuotas las cuales varían según las preferencias del cliente, estas características son mencionadas en la HU5, cumpliendo los requisitos de aceptación mencionados en esta HU.
 El simulador presenta la capacidad de adaptar la tasa de interés del préstamo en función de las características del cliente(monto, plazo, ingresos), eso es mencionado en la HU2, el simulador cumple con los criterios de aceptación mencionados en la HU.
 ## HU casi completadas
-El sistema permite una opción para validar tus datos mediante el uso del carnet del usuario, lo que se menciona en la HU7, pero aun no se implementa de modo que compare datos, únicamente se muestran los datos presentes en el carnet, por lo que esta tarea se encuentra a medio camino.
+El sistema permite una opción para validar tus datos mediante el uso del carnet del usuario, lo que se menciona en la HU7, pero aun no se implementa de modo que compare datos, únicamente se muestran los datos presentes en el carnet, por lo que esta tarea se encuentra a medio camino, al igual que la HU3, la cual cuenta con la capacidad de guardar las simulaciones, únicamente faltando el implementar esto en el interfaz.
 ## HU no completadas
-La HU3 necesita la implementación de una opción para guardar las simulaciones realizadas por el usuario y asociar estas simulaciones a la cuenta única del usuario, la HU4 va relacionada al m0mento de realizar el préstamo, por lo que no se puede implementar en esta etapa temprana del proyecto, aun no hemos comenzado con la implementación de la HU8 dado que fue una necesidad que apareció al momento de realizar las presentaciones, por lo que se encuentra en una etapa muy temprana de planificación.
+La HU4 va relacionada al m0mento de realizar el préstamo, por lo que no se puede implementar en esta etapa temprana del proyecto, aun no hemos comenzado con la implementación de la HU8 dado que fue una necesidad que apareció al momento de realizar las presentaciones, por lo que se encuentra en una etapa muy temprana de planificación.
 # Matriz de trazabilidad
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
