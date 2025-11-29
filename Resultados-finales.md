@@ -78,9 +78,9 @@ Validacion   identidad |   |   |   |   |   |   | X |  
 </html>
 
  
-#¿Fue un éxito el proyecto?
+# ¿Fue un éxito el proyecto?
 El propósito con el cual comenzamos el proyecto fue el crear un simulador atractivo que realizase los procesos mencionados por el cliente, relacionados a la completa automatización de los procesos relacionados a la toma de un crédito, consideramos que la base de este proyecto se pudo implementar, faltando únicamente lo relacionado a la sugerencia del cliente respecto al guardado de las simulaciones, aunque nos falto avanzar en funcionadas mas orientadas a la personalización en el uso de la app, respecto a cosas como la creación de una cuenta, pero a pesar de esas falencias, consideramos que es un proyecto lo suficientemente fuerte como para mantenerse con lo avanzado.
-#Puntos de influencia
+# Puntos de influencia
 Los principales puntos que permitieron llegar a este resultado fueron el haberse enfocado desde el inicio en una arquitectura de microservicios, lo que nos permitió que, al haber construido la base sobre la cual nos asentaríamos, poder desarrollar las funcionalidades adicionales que permitirían que el proyecto floreciera, siendo esto de gran ayuda puesto que nos permitió que, aunque nos equivocásemos al momento de implementar algunas funcionalidades, no fuese algo que afectase de manera tajante en el proyecto, sino que funcionasen como percances mas leves.
 
 
