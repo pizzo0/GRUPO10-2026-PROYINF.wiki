@@ -1,4 +1,5 @@
 - [Pagina principal](Home)
+- Semestre 2025-2
   - [Objetivos y criterios de exito](Objetivos-y-criterios-de-exito)
     - [Objetivos](https://github.com/not-nen/GRUPO24-2025-PROYINF/wiki/Objetivos-y-criterios-de-exito#objetivos)
     - [Criterios de exito](https://github.com/not-nen/GRUPO24-2025-PROYINF/wiki/Objetivos-y-criterios-de-exito#criterios-de-%C3%A9xito)
@@ -9,3 +10,6 @@
   - [Diagramas de secuencia](Diagramas-de-secuencia)
   - [Servicios](Servicios)
   - [Resultados finales](Resultados-finales)
+- Semestre 2026-1
+  - [a](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Autoevaluaci%C3%B3n-SEMAT-y-Alphas)
+  - [b](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Revisi%C3%B3n-de-Requisitos-2025-2)
