@@ -24,4 +24,4 @@ Documentación correspondiente a la continuación y mejora del sistema.
 * [[Autoevaluación SEMAT y Alphas]]
 * [[Alphas prioritarios]] 
 * [[Revisión de Requisitos 2025-2]] 
-  
+* [[Cumplimiento de Objetivos]]
