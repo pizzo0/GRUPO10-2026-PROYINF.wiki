@@ -1,4 +1,4 @@
-[Pagina principal](Home)
+- [Pagina principal](Home)
 - Semestre 2025-2
   - [Objetivos y criterios de exito](Objetivos-y-criterios-de-exito)
     - [Objetivos](https://github.com/not-nen/GRUPO24-2025-PROYINF/wiki/Objetivos-y-criterios-de-exito#objetivos)
