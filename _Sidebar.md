@@ -12,4 +12,6 @@
   - [Resultados finales](Resultados-finales)
 - Semestre 2026-1
   - [Autoevaluación SEMAT y Alphas](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Autoevaluaci%C3%B3n-SEMAT-y-Alphas)
+  - [Alphas prioritarios](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Alphas-prioritarios)
   - [Revisión de Requisitos 2025-2](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Revisi%C3%B3n-de-Requisitos-2025-2)
+  - [Cumplimiento de Objetivos](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Cumplimiento-de-Objetivos)
