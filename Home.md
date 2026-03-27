@@ -17,3 +17,10 @@ Documentación correspondiente a la primera fase del desarrollo del proyecto.
 * [[Resultados finales]]
 
 ## Semestre 2026-1 Nuevo Proyecto
+
+Documentación correspondiente a la continuación y mejora del sistema.
+
+### Hito 1
+* [[Autoevaluación SEMAT y Alphas]] 
+* [[Revisión de Requisitos 2025-2]] 
+  
