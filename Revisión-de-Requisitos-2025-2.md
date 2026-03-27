@@ -1,5 +1,3 @@
-# Revisión de Requisitos 2025-2
-
 Una vista de como va la implementación del sistema.
 
 | ID   | Requisito (HU)                                   | Estado Actual | Evidencia                                                                 | Comentario                                                                                                                                 |
