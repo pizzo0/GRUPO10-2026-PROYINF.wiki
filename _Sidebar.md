@@ -11,5 +11,5 @@
   - [Servicios](Servicios)
   - [Resultados finales](Resultados-finales)
 - Semestre 2026-1
-  - [a](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Autoevaluaci%C3%B3n-SEMAT-y-Alphas)
-  - [b](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Revisi%C3%B3n-de-Requisitos-2025-2)
+  - [Autoevaluación SEMAT y Alphas](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Autoevaluaci%C3%B3n-SEMAT-y-Alphas)
+  - [Revisión de Requisitos 2025-2](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Revisi%C3%B3n-de-Requisitos-2025-2)
