@@ -21,6 +21,7 @@ Documentación correspondiente a la primera fase del desarrollo del proyecto.
 Documentación correspondiente a la continuación y mejora del sistema.
 
 ### Hito 1
-* [[Autoevaluación SEMAT y Alphas]] 
+* [[Autoevaluación SEMAT y Alphas]]
+* [[Alphas prioritarios]] 
 * [[Revisión de Requisitos 2025-2]] 
   
