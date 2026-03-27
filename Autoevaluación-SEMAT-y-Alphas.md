@@ -33,3 +33,5 @@ Justificación: El trabajo de desarrollo ha comenzado y su progreso es monitorea
 Estado actual: Foundation Established (Fundación Establecida - 2/6).
 
 Justificación: Las prácticas clave y herramientas están listas, y las brechas de capacidad han sido analizadas e integradas. Aunque el equipo tiene acceso a las herramientas para hacer su trabajo, no se ha alcanzado el estado In Place debido a que no todo el equipo está involucrado activamente en la inspección y adaptación continua de esta forma de trabajo.
+
+## Alphas Prioritarias
