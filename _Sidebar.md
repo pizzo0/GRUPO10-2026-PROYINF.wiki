@@ -15,3 +15,7 @@
   - [Alphas prioritarios](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Alphas-prioritarios)
   - [Revisión de Requisitos 2025-2](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Revisi%C3%B3n-de-Requisitos-2025-2)
   - [Cumplimiento de Objetivos](https://github.com/pizzo0/GRUPO24-2025-PROYINF/wiki/Cumplimiento-de-Objetivos)
+  - [Tablero de alcance de sistemas de información](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Tablero-de-alcance-de-sistemas-de-informaci%C3%B3n)
+  - [Diagrama de Contexto Actualizado](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Diagrama-de-Contexto-Actualizado)
+  - [Modelo de dominio Actualizado](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Modelo-de-dominio-Actualizado)
+  - [Estimación y Historia de Usuario desarrollada](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Estimaci%C3%B3n-y-Historia-de-Usuario-desarrollada)
