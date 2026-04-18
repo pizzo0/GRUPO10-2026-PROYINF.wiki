@@ -15,5 +15,7 @@
 
 ## Tablero de Alcance (Digital)
 A continuación, se detalla el enlace al tablero interactivo donde se han clasificado los requerimientos.
+<img width="1896" height="942" alt="image" src="https://github.com/user-attachments/assets/a6d46c6b-a1c7-4f4a-a04f-e86895135d4c" />
+
 
 Enlace al Tablero: https://tablero-digital.dcc.uchile.cl/invite/board/156/8ad9d7cd0608f51d
