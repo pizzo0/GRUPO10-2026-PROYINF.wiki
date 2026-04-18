@@ -30,4 +30,4 @@ Documentación correspondiente a la continuación y mejora del sistema.
 * [[Tablero de alcance de sistemas de información]]
 * [[Diagrama de Contexto Actualizado]]
 * [[Modelo de dominio Actualizado]]
-* [[HU desarrollada]]
+* [[Estimación y Historia de Usuario desarrollada]]
