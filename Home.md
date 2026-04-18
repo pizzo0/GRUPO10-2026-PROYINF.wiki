@@ -27,3 +27,4 @@ Documentación correspondiente a la continuación y mejora del sistema.
 * [[Cumplimiento de Objetivos]]
 
 ### Hito 2
+* [[Tablero de alcance]]
