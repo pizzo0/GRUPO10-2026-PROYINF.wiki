@@ -27,6 +27,6 @@ Documentación correspondiente a la continuación y mejora del sistema.
 * [[Cumplimiento de Objetivos]]
 
 ### Hito 2
-* [[Tablero de alcance]]
+* [[Tablero de alcance de sistemas de información]]
 * [[Diagrama de Contexto Actualizado]]
 * [[Modelo de dominio Actualizado]]
