@@ -28,3 +28,5 @@ Documentación correspondiente a la continuación y mejora del sistema.
 
 ### Hito 2
 * [[Tablero de alcance]]
+* [[Diagrama de Contexto Actualizado]]
+* [[Modelo de dominio Actualizado]]
