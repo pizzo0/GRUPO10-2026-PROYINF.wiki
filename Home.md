@@ -25,3 +25,5 @@ Documentación correspondiente a la continuación y mejora del sistema.
 * [[Alphas prioritarios]] 
 * [[Revisión de Requisitos 2025-2]] 
 * [[Cumplimiento de Objetivos]]
+
+### Hito 2
