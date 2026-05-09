@@ -31,3 +31,6 @@ Documentación correspondiente a la continuación y mejora del sistema.
 * [[Diagrama de Contexto Actualizado]]
 * [[Modelo de dominio Actualizado]]
 * [[Estimación y Historia de Usuario desarrollada]]
+
+### Hito 3
+* [[Historia de Usuario desarrollada]]
