@@ -6,7 +6,7 @@ Tras analizar el impacto de los nuevos requisitos del cliente, se determinó que
 ---
 
 ### Justificación de Estabilidad
-Los nuevos requisitos (HU13, HU14, HU16, HU17) se centran en las etapas de simulación y carga documental. Estas funcionalidades representan información adicional que se acopla naturalmente al modelo actual:
+Los nuevos requisitos se centran en las etapas de simulación y carga documental. Estas funcionalidades representan información adicional que se acopla naturalmente al modelo actual:
 
 * **Simulación inteligente:** Se resuelve mediante lógica de cálculo interna.
 * **Ofertas recomendadas:** Es una especialización de la entidad Oferta.
