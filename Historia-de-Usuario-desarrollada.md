@@ -2,7 +2,7 @@
 
 Se desarrolló la **[Historia de Usuario 16](https://github.com/pizzo0/GRUPO10-2026-PROYINF/issues/16)**.
 
-A pesar de no ser la historia de usuario más compleja de desarrollar, se decidió desarrollar esta ya que:
+Se decidió desarrollar esta ya que:
 
 * Uno de los requisitos nuevos era específicamente escanear los documentos de manera automática a la hora de hacer la solicitud.
 * Por temas de flujo de usuario, era la pieza necesaria para conectar la carga de archivos con el resto del sistema.
