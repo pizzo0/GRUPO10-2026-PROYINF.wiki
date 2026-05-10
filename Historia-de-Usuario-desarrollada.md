@@ -16,7 +16,6 @@ A pesar de no ser la historia de usuario más compleja de desarrollar, se decidi
 * En el **front end** la lógica que sigue el escáner es:
     * Le pide al usuario elegir que tipo de documento quiere escanear (carnet, cotizaciones, residencia , etc.).
     * Se configuro distintos promts dependiendo de que tipo de archivo era, por ejemplo: “Analiza esta cédula de identidad chilena. Es crítico que el RUN y el N° de Serie (documento) sean exactos. Extrae en JSON plano:
-
 {
 "run": "RUT",
 "nombres": "Nombres",
