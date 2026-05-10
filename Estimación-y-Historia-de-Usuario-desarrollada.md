@@ -49,14 +49,7 @@ Lo que se desarrollo fue:
   * Si en algun caso, alguno se repite (por ejemplo, menor CAE y menor cuota mensual es el mismo monto y plazo), entonces se devuelven como 1 (en el mismo ejemplo, se menciona que es menor CAE y menor cuota).
   * Nos planteamos igual mejorarlo o añadir mas criterios para dar recomendaciones, pero por ahora es lo que logramos implementar.
 
-Como esto ya esta implementado, se puede probar ya si se corre el sistema.
-
-Aun falta desarrollar:
-
-* Que estime la probabilidad de aprobacion.
-* Que muestre esta estimación en pantalla.
-
-Pero esto se desarrollara a la par de la [Historia de Usuario 14](https://github.com/pizzo0/GRUPO10-2026-PROYINF/issues/14), aun que su implementación no es compleja. Basicamente, lo que tendriamos que hacer seria utilizar el sistema de scoring de riesgo que ya tenemos, y hacer rangos de aprobacion estimadas para mostrarle al usuario.
+Como esto ya esta implementado, se puede probar en la página, ya funcionando.
 
 ## Tareas de la HU
 
