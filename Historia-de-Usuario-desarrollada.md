@@ -16,7 +16,7 @@ A pesar de no ser la historia de usuario más compleja de desarrollar, se decidi
 * En el **front end** la lógica que sigue el escáner es:
     * Le pide al usuario elegir que tipo de documento quiere escanear (carnet, cotizaciones, residencia , etc.).
     * Se configuro distintos promts dependiendo de que tipo de archivo era, por ejemplo: “Analiza esta cédula de identidad chilena. Es crítico que el RUN y el N° de Serie (documento) sean exactos. Extrae en JSON plano:
-```json
+
 {
 "run": "RUT",
 "nombres": "Nombres",
@@ -26,7 +26,6 @@ A pesar de no ser la historia de usuario más compleja de desarrollar, se decidi
 "nacionalidad":"País de origen"
 }
 
-```
 
 * Luego se muestran los datos al cliente para poder corroborar que están bien o los pueda editar.
 * Se utilizó el modelo gemini-3.1-flash-lite porque, aunque sea más lento que otros modelos nos da hartas peticiones al día (500) para poder probar que funciona bien.
