@@ -34,4 +34,5 @@ Documentación correspondiente a la continuación y mejora del sistema.
 
 ### Hito 3
 * [[Historia de Usuario desarrollada]]
+* [[Que más se hizo]]
 * [[Pruebas Unitarias]]
