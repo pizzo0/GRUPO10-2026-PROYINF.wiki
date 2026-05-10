@@ -23,4 +23,5 @@
     - [Estimación y Historia de Usuario desarrollada](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Estimaci%C3%B3n-y-Historia-de-Usuario-desarrollada)
   - Hito 3
     - [Historia de Usuario desarrollada](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Historia-de-Usuario-desarrollada)
+    - [Que más se hizo](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Que-m%C3%A1s-se-hizo)
     - [Pruebas Unitarias](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Pruebas-Unitarias)
