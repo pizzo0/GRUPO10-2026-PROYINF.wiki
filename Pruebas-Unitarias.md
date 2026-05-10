@@ -12,7 +12,7 @@ Para estas pruebas, se validó con el `creditType="consumption"`, que es el mas 
 
 ### Contexto de ejecución
 
-Se enviaron múltiples simulaciones válidas utilizando distintos valores límite y combinaciones permitidas por el sistema, junto con una simulación más normal.
+Se probaron múltiples simulaciones válidas utilizando distintos valores límite y combinaciones permitidas por el sistema, junto con una simulación más normal.
 
 ### Inputs
 
