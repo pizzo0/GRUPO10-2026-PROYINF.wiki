@@ -5,10 +5,9 @@ Se utilizó la siguiente escala de estimación:
 - `1`: Regalado de hacer
 - `2`: Muy fácil  
 - `3`: Fácil  
-- `4`: Medio  
-- `5`: Difícil  
-- `6`: Muy difícil  
-- `7`: Epico
+- `4`: Medio 
+- `5`: Dificil  
+- `6`: Alto esfuerzo
 
 Y obtuvimos lo siguiente:
 
@@ -18,7 +17,7 @@ Y obtuvimos lo siguiente:
 | HU14 | 5 |
 | HU15 | 4 |
 | HU16 | 6 |
-| HU17 | 5 |
+| HU17 | 4 |
 
 Notar que, a pesar de haber varios en un nivel alto, no es que no se vayan a desarrollar, solo es que nos tomara mucho tiempo de realizarla (o al menos eso estimamos).
 
