@@ -3,11 +3,12 @@
 Se utilizó la siguiente escala de estimación:
 
 - `1`: Regalado de hacer
-- `2`: Muy fácil  
-- `3`: Fácil  
-- `4`: Medio 
-- `5`: Dificil  
-- `6`: Alto esfuerzo
+- `2`: Muy fácil
+- `3`: Fácil
+- `4`: Medio
+- `5`: Dificil
+- `6`: Muy dificil
+- `7`: Alto esfuerzo
 
 Y obtuvimos lo siguiente:
 
