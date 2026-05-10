@@ -16,7 +16,7 @@ Y obtuvimos lo siguiente:
 |----|--------------|
 | HU13 | 4 |
 | HU14 | 5 |
-| HU15 | 4 |
+| HU15 | 3 |
 | HU16 | 6 |
 | HU17 | 4 |
 
