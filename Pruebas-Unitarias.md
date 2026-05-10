@@ -89,7 +89,7 @@ Se realizaron pruebas con imágenes válidas de cédulas de identidad para verif
 
 | Caso | documentType (URL) | Archivo enviado |
 |---|---|---|
-| Carnet chileno | carnet | carnet_prueba.jpg |
+| Carnet chileno | carnet | carnet_real_test.jpg |
 
 En este caso, el prompt utilizado instruye a la IA a extraer específicamente: `{"run": "RUT", "nombres": "Nombres", "apellidos": "Paterno y Materno", "serie": "N° Documento", "vencimiento": "DD-MM-AAAA", "nacionalidad":"País de origen"}`. El archivo se envía mediante `form-data` bajo la llave `file`.
 
