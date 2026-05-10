@@ -21,5 +21,5 @@ Este componente representa la nueva funcionalidad de **simulación inteligente**
 Representa la capacidad de captura automática de información desde archivos PDF.
 * **Interacción:** Procesa documentos (liquidaciones de sueldo, certificados) enviados por el cliente.
 * **Salida:** Datos extraídos y clasificación automática del documento.
-* **Asociado a:** HU16 (Captura automática) y HU17 (Clasificación de documentos).
+* **Asociado a:** HU16 (Captura automática).
 
