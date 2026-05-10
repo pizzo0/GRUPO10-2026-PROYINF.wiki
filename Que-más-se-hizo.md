@@ -13,7 +13,7 @@ A partir de las observaciones del Hito 2, se hicieron los siguientes cambios:
 A parte de la HU desarrollada, se desarrollo lo siguiente:
 
 * Se reworkeo el backend y la bdd, para dejar de lado el "spaninglish" y que a veces se utilizara camelCase y otras veces snake_case, dejando camelCase para todo (o todo lo que se pudo).
-* Se mejoro la bdd, a una que fuese mas acorde a lo que queremos hacer, ya que el schema anterior era demasiado simple.
+* Se mejoro el schema de la bdd, a una que fuese mas acorde a lo que queremos hacer, ya que el schema anterior era demasiado simple.
 * Se ordeno el backend y se hizo en general un rework de como se manejaba la configuracion de los creditos.
 * Se arreglaron varios componentes del backend por los cambios que se hicieron a la bdd, y en su gran parte ya esta todo funcional, solo detalles pequeños en el momento que estoy escribiendo esto no funcionan, como el guardar simulaciones (si funciona para cuando mandemos el hito, es porque se alcanzo a arreglar jaja).
 * Se movio a `/shared/schemas/schema.js` lo que antes estaba en `/frontend/src/schemas/schema.js`, para aprovechar estos esquemas que se hicieron con zod, para validar lo mismo en en backend y en el frontend, sin tener que repetir codigo o tener que estar copiando lo del frontend al backend y viceversa.
