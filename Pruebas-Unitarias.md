@@ -74,7 +74,8 @@ Para cada caso probado, se espera:
 
 # 2) Extracción de Información de Documentos (Escáner IA)
 
-Se desarrolló la **Historia de Usuario 16**, correspondiente al [post-it de solicitud/automatización de extracción]. Se eligió esta historia para el avance actual debido a que, dentro del Mínimo Producto Viable (MVP), el escáner es la puerta de entrada de la información y la pieza necesaria para conectar la carga de archivos con el resto del sistema, cumpliendo con la automatización esperada por el cliente.
+Se probó el endpoint `POST /api/documents/:documentType`, basado en la [Historia de Usuario 16](https://github.com/pizzo0/GRUPO10-2026-PROYINF/issues/16) (post-it de solicitud/automatización de extracción).
+Se eligió esta historia para el avance actual debido a que, dentro del Mínimo Producto Viable (MVP), el escáner es la puerta de entrada de la información y la pieza necesaria para conectar la carga de archivos con el resto del sistema, cumpliendo con la automatización esperada por el cliente.
 
 Para la implementación, se configuró una API Key en Google AI Studio utilizando el modelo `gemini-1.5-flash-lite`. Este modelo permite un flujo de hasta 500 peticiones diarias, ideal para la fase de pruebas. El backend (puerto 5000) recibe la imagen, la procesa según el `documentType` y devuelve un JSON plano al frontend (puerto 3000) para su verificación.
 
