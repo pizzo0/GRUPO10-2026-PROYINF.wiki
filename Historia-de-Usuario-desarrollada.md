@@ -25,6 +25,7 @@ A pesar de no ser la historia de usuario más compleja de desarrollar, se decidi
 "vencimiento": "DD-MM-AAAA",
 "nacionalidad":"País de origen"
 }
+
 * Luego se muestran los datos al cliente para poder corroborar que están bien o los pueda editar.
 * Se utilizó el modelo gemini-3.1-flash-lite porque, aunque sea más lento que otros modelos nos da hartas peticiones al día (500) para poder probar que funciona bien.
 
