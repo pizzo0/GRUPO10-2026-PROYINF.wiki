@@ -8,7 +8,7 @@ Se utilizó la siguiente escala de estimación:
 - 4 → Medio  
 - 5 → Difícil  
 - 6 → Muy difícil  
-- 7 → Imposible
+- 7 → Epico
 
 Y obtuvimos lo siguiente:
 
