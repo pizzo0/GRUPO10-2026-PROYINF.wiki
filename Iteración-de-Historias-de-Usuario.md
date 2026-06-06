@@ -1,6 +1,6 @@
 ## Tabla de Clasificación de Historias de Usuario (HUs)
 
-| ID | Historia de Usuario | Estado Actual | Estado Hito 4 (Mantener / Modificar / Reformular) | Justificación (Rationale) |
+| HU id | Historia de Usuario | Estado Actual | Estado Hito 4 (Mantener / Modificar / Reformular) | Justificación (Rationale) |
 | :--- | :--- | :--- | :--- | :--- |
 | <nobr>**HU-01**</nobr> | Automatización de procesos sin intermediarios | Cancelada | *Por definir* | *Por definir en equipo* |
 | <nobr>**HU-02**</nobr> | Asignación personalizada de préstamos | En proceso | *Por definir* | *Por definir en equipo* |
