@@ -36,3 +36,8 @@ Documentación correspondiente a la continuación y mejora del sistema.
 * [[Historia de Usuario desarrollada]]
 * [[Que más se hizo]]
 * [[Pruebas Unitarias]]
+
+### Hito 4
+* [[Evaluación de Arquitectura y Concerns]]
+* [[Iteración de Historias de Usuario]]
+* [[Registro de Trabajo y Bitácora]]
