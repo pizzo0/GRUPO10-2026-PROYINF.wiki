@@ -13,3 +13,9 @@ Para lograr esto, el diseño separa la etapa de Simulación de la generación de
 **Trade-offs y Riesgos:**
 - Trade-offs: Para ganar velocidad y facilidad de uso, se sacrifica la validación profunda de seguridad en el primer paso. Se prioriza dar una respuesta rápida asumiendo de entrada que los datos básicos son correctos.
 - Riesgos: Al ser tan fácil simular, existe el riesgo de recibir spam de solicitudes masivas que saturen el sistema. Además, aumenta la probabilidad de rechazar a muchos clientes más adelante en el flujo cuando se validen sus antecedentes reales.
+
+### Concern 2:
+**Descripción:** 
+
+### Concern 3: 
+**Descripción:** 
