@@ -1,4 +1,4 @@
-### Tabla de Clasificación de Historias de Usuario (HUs)
+### Tabla de Clasificación de Historias de Usuario trabajadas (HUs)
 
 | ID | Historia de Usuario | Estado | Acción | Justificación (Rationale) |
 | :--- | :--- | :--- | :--- | :--- |
