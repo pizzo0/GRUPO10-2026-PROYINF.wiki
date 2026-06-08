@@ -25,3 +25,7 @@
     - [Historia de Usuario desarrollada](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Historia-de-Usuario-desarrollada)
     - [Que más se hizo](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Que-m%C3%A1s-se-hizo)
     - [Pruebas Unitarias](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Pruebas-Unitarias)
+  - Hito 4
+    - [Evaluación de Arquitectura y Concerns](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura-y-Concerns)
+    - [Iteración de Historias de Usuario](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Iteraci%C3%B3n-de-Historias-de-Usuario)
+    - [Historia de Usuario desarrollada](https://github.com/pizzo0/GRUPO10-2026-PROYINF/issues/15)
