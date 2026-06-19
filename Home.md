@@ -43,3 +43,4 @@ Documentación correspondiente a la continuación y mejora del sistema.
 * [Historia de Usuario desarrollada](https://github.com/pizzo0/GRUPO10-2026-PROYINF/issues/15)
 
 ### Hito 5
+* [[Gestión de Re-Estimaciones y Planificación de Performance]]
