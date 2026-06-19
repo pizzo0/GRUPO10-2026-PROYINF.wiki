@@ -41,3 +41,5 @@ Documentación correspondiente a la continuación y mejora del sistema.
 * [[Evaluación de Arquitectura y Concerns]]
 * [[Iteración de Historias de Usuario]]
 * [Historia de Usuario desarrollada](https://github.com/pizzo0/GRUPO10-2026-PROYINF/issues/15)
+
+### Hito 5
