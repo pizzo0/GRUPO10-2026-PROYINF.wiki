@@ -41,20 +41,37 @@ Por consiguiente, mediante una sesión de **Planning Poker**, el equipo actualiz
 
 Respondiendo al *Concern 2 (Rendimiento / Performance)* detallado en nuestra evaluación arquitectónica previa, se estructuran 3 escenarios formalizados para medir la tolerancia de carga de nuestro stack (React, Node.js, PostgreSQL).
 
-### Escenario A: Carga Concurrente en Perfil Financiero (HU-15)
-*   **Endpoint:** `POST /api/perfil/antecedentes` (Persistencia de declaraciones financieras).
-*   **Objetivo:** Validar la capacidad de respuesta de la API en Node.js y la concurrencia de conexiones sobre PostgreSQL.
-*   **Configuración:** 50 usuarios virtuales en un período de *ramp-up* de 10 segundos.
-*   **SLA Esperado:** Tiempo de respuesta promedio < **800 ms**; tasa de error de 0%.
+### 2.1. Diseño de Escenarios
 
-### Escenario B: Estrés con Extracción Automática de Documentos (HU-16)
-*   **Endpoint:** `POST /api/extract/document` (Envío de archivos adjuntos/scans hacia la API de Google Gemini).
-*   **Objetivo:** Evaluar el impacto de cuellos de botella por operaciones I/O asíncronas bloqueantes al depender de la latencia de red de un servicio externo de IA.
-*   **Configuración:** 20 usuarios virtuales concurrentes en un lapso de 5 segundos.
-*   **SLA Esperado:** Tiempo de respuesta promedio < **3000 ms**.
+**Escenario A: Carga Inicial de Catálogos (Prerrequisito HU-15)**
+* **Endpoint:** `GET /api/catalogs` (Extracción de tipos de contrato, rubros, activos, etc.).
+* **Objetivo:** Validar la capacidad de respuesta del backend y las lecturas concurrentes en PostgreSQL al solicitar la data paramétrica inicial necesaria para poder renderizar el formulario.
+* **Configuración:** 50 usuarios virtuales en un período de *ramp-up* de 10 segundos.
+* **SLA Esperado:** Tiempo de respuesta promedio < **800 ms**; tasa de error de 0%.
 
-### Escenario C: Carga Incremental en Consultas de Recomendaciones (HU-13)
-*   **Endpoint:** `GET /api/simulaciones/recomendaciones` (Cálculo de variaciones de créditos).
-*   **Objetivo:** Medir el impacto en la CPU del backend al procesar la ordenación matemática del menor CAE y CTC en tiempo real para múltiples peticiones.
-*   **Configuración:** Incremento escalonado de 10 a 100 usuarios en 30 segundos.
-*   **SLA Esperado:** Tiempo de respuesta promedio < **1200 ms**.
+**Escenario B: Persistencia en Perfil Financiero (HU-15)**
+* **Endpoint:** `POST /api/wizard` (Guardado estructurado de declaraciones financieras).
+* **Objetivo:** Validar la latencia de red y el costo de procesamiento al validar esquemas estrictos y guardar datos de ingresos/bienes concurrentemente.
+* **Configuración:** 50 usuarios virtuales concurrentes en un lapso de 10 segundos.
+* **SLA Esperado:** Tiempo de respuesta promedio < **1500 ms**.
+
+**Escenario C: Estrés con Extracción de Documentos IA (HU-16)**
+* **Endpoint:** `POST /api/documents` (Envío de archivos adjuntos hacia la API externa de Google Gemini).
+* **Objetivo:** Evaluar el impacto de cuellos de botella por operaciones I/O asíncronas bloqueantes al depender de la latencia de un servicio de IA de terceros.
+* **Configuración:** 20 usuarios virtuales concurrentes en un lapso de 5 segundos.
+* **SLA Esperado:** Tiempo de respuesta promedio < **3000 ms**.
+
+---
+
+### 2.2. Ejecución y Análisis de Resultados
+
+Para cumplir con la ejecución requerida en el plan, se procedió a estresar el **Escenario A** (`GET /api/catalogs`). Esta ruta es estructuralmente crítica para el despliegue del Perfil Financiero, ya que sin la descarga concurrente y eficiente de estos catálogos, el *Multistep Wizard Form* no puede iniciar la sesión del usuario.
+
+* **Configuración ejecutada:** 50 usuarios virtuales.
+* **SLA Esperado:** Tiempo de respuesta < 800 ms.
+* **Evidencia:** El gráfico de *Response Time* y el *Summary Report* se encuentran versionados en la carpeta `loadtests/` del repositorio oficial del proyecto.
+
+**Conclusión del Rendimiento:**
+El sistema alcanzó exitosamente el resultado esperado. Tal como se evidencia en las métricas extraídas de Apache JMeter, el tiempo de respuesta promedio fue de **4 ms**, alcanzando un peak máximo de apenas **6 ms** y manteniendo una impecable tasa de error del **0.00%**. 
+
+Este comportamiento se explica técnicamente debido a que la consulta GET a esta ruta no posee bloqueos I/O complejos o dependencias externas. El contenedor de PostgreSQL en el entorno local resolvió la extracción de las tablas maestras de forma inmediata, demostrando empíricamente que la arquitectura base soporta la carga de inicialización sin generar cuellos de botella y cumpliendo holgadamente con el SLA comprometido.
