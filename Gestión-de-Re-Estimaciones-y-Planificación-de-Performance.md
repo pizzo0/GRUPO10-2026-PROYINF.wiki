@@ -70,3 +70,16 @@ Por consiguiente, mediante una sesión de **Planning Poker**, el equipo actualiz
 | :--- | :--- | :---: | :---: | :--- |
 | **HU-14** | Selección de Modalidad de Solicitud | 5 SP | **5 SP** | **Se mantiene.** El esfuerzo algorítmico sigue siendo de complejidad media. Dado que el Wizard Form ya está adaptado y conectado centralizadamente al backend en PostgreSQL, la base técnica estructural ya está pavimentada. |
 | **HU-17** | Extensión a Créditos Hipotecarios / Otros | 4 SP | **5 SP** | **Aumenta.** Si bien el backend se refactorizó para evitar harcodeo absoluto de créditos de consumo, la lógica de simulación, tasas y variables de un crédito hipotecario conlleva un análisis financiero y reglas de negocio más complejas. |
+
+### 3. Trabajo Realizado
+
+| Tarea | Descripción | Tiempo Empleado |
+| :--- | :--- | :---: |
+| Inspección de código con SonarQube | Se conectó el repositorio a SonarCloud y se ejecutó el análisis estático sobre `backend/controllers/wizard.js`, identificando 3 issues entre vulnerabilidades de seguridad y code smells. | 1h |
+| Documentación de hallazgos y captura de evidencia | Se describieron los 3 quality issues con sus severidades, se tomaron capturas de pantalla y se versionaron los resultados en `inspections/`. | 30m |
+| Corrección de quality issues e incorporación a la plataforma | Se resolvieron los 3 issues identificados: estandarización de imports con prefijo `node:`, sanitización de rutas con `path.basename()` y configuración de límite de tamaño en Multer. | 1.5h |
+| Re-inspección con SonarCloud | Se ejecutó el análisis posterior a las correcciones, confirmando la resolución exitosa de todos los issues. Se versionó la captura en `inspections/`. | 20m |
+| Diseño del plan de pruebas de performance (JMeter) | Se diseñaron 3 escenarios de prueba de carga con Apache JMeter, definiendo para cada uno el endpoint a estresar, la configuración de usuarios virtuales y el SLA esperado. | 1h |
+| Ejecución y análisis de prueba JMeter | Se ejecutó el Escenario A con 50 usuarios virtuales, se analizaron los resultados obtenidos y se versionaron los gráficos de response time en `loadtests/`. | 1h |
+| Re-estimación de HUs | Se realizó una sesión de Planning Poker para redefinir la escala de Story Points a Fibonacci, analizar la precisión de las HUs implementadas y re-estimar las HUs pendientes con sus justificaciones. | 1h |
+| **TIEMPO TOTAL** | - | **6h 20m** |
