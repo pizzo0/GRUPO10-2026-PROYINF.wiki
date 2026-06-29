@@ -29,3 +29,6 @@
     - [Evaluación de Arquitectura y Concerns](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura-y-Concerns)
     - [Iteración de Historias de Usuario](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Iteraci%C3%B3n-de-Historias-de-Usuario)
     - [Historia de Usuario desarrollada](https://github.com/pizzo0/GRUPO10-2026-PROYINF/issues/15)
+  - Hito 5
+    - [Inspección de Código con Sonarqube](https://github.com/pizzo0/GRUPO10-2026-PROYINF/blob/main/inspections/informe_sonarqube.md)
+    - [Gestión de Re-Estimaciones y Planificación de Performance](https://github.com/pizzo0/GRUPO10-2026-PROYINF/wiki/Gesti%C3%B3n-de-Re-Estimaciones-y-Planificaci%C3%B3n-de-Performance)
