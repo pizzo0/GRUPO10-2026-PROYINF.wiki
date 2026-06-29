@@ -81,5 +81,5 @@ Por consiguiente, mediante una sesión de **Planning Poker**, el equipo actualiz
 | Re-inspección con SonarCloud | Se ejecutó el análisis posterior a las correcciones, confirmando la resolución exitosa de todos los issues. Se versionó la captura en `inspections/`. | 20m |
 | Diseño del plan de pruebas de performance (JMeter) | Se diseñaron 3 escenarios de prueba de carga con Apache JMeter, definiendo para cada uno el endpoint a estresar, la configuración de usuarios virtuales y el SLA esperado. | 1h |
 | Ejecución y análisis de prueba JMeter | Se ejecutó el Escenario A con 50 usuarios virtuales, se analizaron los resultados obtenidos y se versionaron los gráficos de response time en `loadtests/`. | 1h |
-| Re-estimación de HUs | Se realizó una sesión de Planning Poker para redefinir la escala de Story Points a Fibonacci, analizar la precisión de las HUs implementadas y re-estimar las HUs pendientes con sus justificaciones. | 1h |
+| Re-estimación de HUs | Se redefinio la escala de Story Points a Fibonacci, analizar la precisión de las HUs implementadas y re-estimar las HUs pendientes con sus justificaciones. | 1h |
 | **TIEMPO TOTAL** | - | **6h 20m** |
